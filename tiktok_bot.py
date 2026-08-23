@@ -156,4 +156,7 @@ async def niches_command(update: Update, context: ContextTypes.DEFAULT_TYPE):
 async def about_command(update: Update, context: ContextTypes.DEFAULT_TYPE):
     about_text = (
         "🤖 <b>About This Bot</b>\n\n"
-        "Uses AI to
+async def about_command(update: Update, context: ContextTypes.DEFAULT_TYPE):
+    about_text = (
+        "🤖 <b>About This Bot</b>\n\n"
+        "Uses AI to generate creative TikTok usernames based on your content niche.\n\n"
